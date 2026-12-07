@@ -8,7 +8,7 @@
 
 - Creo scripts y UI para servidores de roleplay en FiveM.
 - Trabajo con Qbox y el ecosistema ox: ox_lib, ox_inventory y ox_target.
-- Ahora mismo: armando mi tienda **flvco.sh** y aprendiendo JavaScript.
+- Ahora mismo: armando mi tienda **flvco.sh**.
 
 ### Contacto
 
